@@ -1,0 +1,6 @@
+c:\users\студент\documents\visual studio 2012\Projects\ConsoleApplication39\ConsoleApplication39\bin\Debug\ConsoleApplication39.exe.config
+c:\users\студент\documents\visual studio 2012\Projects\ConsoleApplication39\ConsoleApplication39\bin\Debug\ConsoleApplication39.exe
+c:\users\студент\documents\visual studio 2012\Projects\ConsoleApplication39\ConsoleApplication39\bin\Debug\ConsoleApplication39.pdb
+c:\users\студент\documents\visual studio 2012\Projects\ConsoleApplication39\ConsoleApplication39\obj\Debug\ConsoleApplication39.csprojResolveAssemblyReference.cache
+c:\users\студент\documents\visual studio 2012\Projects\ConsoleApplication39\ConsoleApplication39\obj\Debug\ConsoleApplication39.exe
+c:\users\студент\documents\visual studio 2012\Projects\ConsoleApplication39\ConsoleApplication39\obj\Debug\ConsoleApplication39.pdb
